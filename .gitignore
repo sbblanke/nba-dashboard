@@ -1,0 +1,18 @@
+# Python virtual environment (don't commit this!)
+venv/
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables (if we add API keys later)
+.env
+
+#Claude files
+CLAUDE.md
